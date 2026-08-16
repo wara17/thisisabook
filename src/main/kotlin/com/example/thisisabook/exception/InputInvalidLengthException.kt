@@ -1,7 +1,9 @@
 package com.example.thisisabook.exception
 
+import com.example.thisisabook.constant.ErrorConstant
+
 class InputInvalidLengthException(): BaseResponseException(
-    "4001",
-    "error",
-    "Input length is invalid"
+    ErrorConstant.INVALID_INPUT_LENGTH.code,
+    ErrorConstant.INVALID_INPUT_LENGTH.type,
+    ErrorConstant.INVALID_INPUT_LENGTH.message
 )
